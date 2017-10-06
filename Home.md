@@ -1,0 +1,3 @@
+Welcome to the webtoken wiki!
+
+Webtoken blockchain project modeled after Ethereum and Filecoin. Made to support contracts, decentralized apps, and data storage. Designed to allow the decentralized storage of public data such as websites and apps. Webtoken blockchain uses a record system that models the Filecoin system to allow users to pay nodes to store their data. Webtoken features a new structure that supports the querying of data to locate a node where certain data is being stored.
