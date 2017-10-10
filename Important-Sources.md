@@ -16,6 +16,6 @@ account creation - https://en.bitcoin.it/wiki/Technical_background_of_version_1_
 
 Protocol and system ideas - https://medium.com/@preethikasireddy/how-does-ethereum-work-anyway-22d1df506369
 
-subprocess - https://docs.python.org/3/library/subprocess.html
+subprocess - https://docs.python.org/3.7/library/subprocess.html
 
 
