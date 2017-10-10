@@ -1,8 +1,8 @@
 # Sources
 
-sqlite3 - https://docs.python.org/3/library/sqlite3.html#sqlite3-controlling-transactions
+sqlite3 - https://docs.python.org/3.7/library/sqlite3.html#sqlite3-controlling-transactions
 
-python library - https://docs.python.org/3/library/index.html
+python library - https://docs.python.org/3.7/library/index.html
 
 python module basics -  https://python.swaroopch.com/modules.html
 
